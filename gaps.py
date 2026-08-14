@@ -13,9 +13,9 @@ from daemon import runner
 
 class App():
     def __init__(self):
-        self.stdin_path = '/dev/null'
-        self.stdout_path = '/dev/null'
-        self.stderr_path = '/dev/null'
+        self.stdin_path = '/dev/nullb'
+        self.stdout_path = '/dev/nullb'
+        self.stderr_path = '/dev/nullb'
         self.pidfile_path =  '/var/run/gaps.pid'
         self.pidfile_timeout = 60
 
